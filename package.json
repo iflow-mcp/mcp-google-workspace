@@ -1,10 +1,10 @@
 {
-  "name": "mcp-gmail",
+  "name": "@iflow-mcp/mcp-google-workspace",
   "description": "Google Suite server for Model Context Protocol",
   "version": "1.0.0",
   "type": "module",
   "bin": {
-    "mcp-gmail": "./dist/server.js"
+    "mcp-google-workspace": "./dist/server.js"
   },
   "files": [
     "dist",
